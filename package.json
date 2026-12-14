@@ -1,0 +1,15 @@
+{
+  "name": "liskin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LISKIN - your personal skincare space (PWA + funções serverless)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node test/due.test.mjs && node test/api.test.mjs && node test/shim.test.mjs"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.34.0",
+    "web-push": "^3.6.7"
+  }
+}
